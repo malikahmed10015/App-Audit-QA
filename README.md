@@ -31,7 +31,7 @@ Ask Claude something like **"audit the app"**, **"QA test all scenarios"**, **"f
 
 ## Scripts
 
-`SKILL.md` contains its own copy of each script, so the skill works on its own. The files in `scripts/` are the same tools, ready to run by hand.
+`SKILL.md` stays small: it runs the scripts from the `scripts/` folder next to it, or downloads them from this repo if that folder isn't there. You can also run them by hand.
 
 | Script | What it does |
 |---|---|
