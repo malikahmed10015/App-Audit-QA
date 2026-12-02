@@ -1,8 +1,37 @@
-# App Audit QA: scripts
+# App Audit QA
 
-Test scripts used by the **app-audit-qa** skill (Claude) to audit Android apps and HTML app prototypes before publishing on Google Play.
+A Claude skill that audits, tests and fixes Android apps (Kotlin/Compose source or APK) and HTML app prototypes, the way a QA firm would before a Google Play launch, until the app is ready to publish.
 
-The skill downloads these at run time, so it stays small. You can also run them by hand.
+| File | What it is |
+|---|---|
+| [`SKILL.md`](SKILL.md) | The skill: the full audit, QA and fix process Claude follows |
+| [`scripts/`](scripts) | The test scripts the skill runs (also usable by hand) |
+
+## Install the skill
+
+**Claude Code (any computer):**
+
+```bash
+git clone https://github.com/malikahmed10015/App-Audit-QA.git ~/.claude/skills/app-audit-qa
+```
+
+On Windows (PowerShell):
+
+```powershell
+git clone https://github.com/malikahmed10015/App-Audit-QA.git "$env:USERPROFILE\.claude\skills\app-audit-qa"
+```
+
+**Claude app (claude.ai or desktop):** download this repo as a ZIP (**Code → Download ZIP**), then upload it in **Settings → Capabilities → Skills**.
+
+To update later, run `git pull` inside that folder.
+
+## Use it
+
+Ask Claude something like **"audit the app"**, **"QA test all scenarios"**, **"find dead ends"** or **"make it ready to publish"**, and point it at your project folder, APK or `index.html` prototype.
+
+## Scripts
+
+`SKILL.md` contains its own copy of each script, so the skill works on its own. The files in `scripts/` are the same tools, ready to run by hand.
 
 | Script | What it does |
 |---|---|
